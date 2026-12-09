@@ -101,7 +101,7 @@ ccflags-y += -DKSU_VERSION=$(KSU_VERSION)
 ccflags-y += -DKSU_VERSION_FULL=\"$(KSU_VERSION_FULL)\"
 
 ifdef CONFIG_KSU_MULTI_MANAGER_SUPPORT
-$(info -- Supported Managers: KernelSU Official, KOWSU, BakaSU )
+$(info -- Supported Managers: BakaSU/ReSukiSU, KernelSU Official, KOWSU, KernelSU-Next, WildKSU, SukiSU-Ultra, RKSU, 5ec1cff/MKSU, Neko, MamboSU, pershoot )
 endif
 
 KERNEL_VERSION := $(VERSION).$(PATCHLEVEL)
